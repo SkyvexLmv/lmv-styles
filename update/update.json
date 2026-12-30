@@ -1,8 +1,8 @@
 {
-  "version": "1.4.1",
-  "file": "LMV-Styles-update.jar",
-  "size": 369358,
-  "sha256": "62a2ce90435ba3de999be9e297f9175e2f1e2e6b428d0f0cce1298b32c03ab26",
-  "notes": "Neue Updates sind jetzt schon nach einem einzigen Neustart drin",
-  "signature": "lm4hRvnlr97WYBxcl0aQMN8PKH0HXwpH2o4KpnivZb9FS5kZH2iwls4scHjXzZ7ghgDc/1xi5roQt/R7/HdZAg=="
+  "version": "1.4.2",
+  "file": "LMV-Styles-1.4.2.jar",
+  "size": 370603,
+  "sha256": "f7ff6a89624fe9510895e80e83ee8f37d375fadd1828ffaeef6fd3d3780e8bbe",
+  "notes": "Neu: Döner als Hut",
+  "signature": "G9XLf6w7peNmzwJFKeaiTDyIDxKuSrrEZXNFUvvlxYkEZ5mzXaCRKd7Jun2NRFuJoAPZL5c/G9nMomKG7+gjDA=="
 }
