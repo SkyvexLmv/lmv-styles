@@ -1,8 +1,8 @@
 {
-  "version": "1.6.0",
-  "file": "LMV-Styles-1.6.0.jar",
-  "size": 562160,
-  "sha256": "7886751909474394e1715a8719c21a47ea8b50c5e34c8fcfc548001a22652c39",
-  "notes": "Neu: Telefonieren, Zoom und FPS-HUD",
-  "signature": "Jna+o3JGQCXuC27eStEbnOlZR7dsRpta4F0GDXaJDB9jyvwIqhT/LZ9KrCoMazhKegvwwSwTisD6fSOM1kwSDw=="
+  "version": "1.7.0",
+  "file": "LMV-Styles-1.7.0.jar",
+  "size": 533549,
+  "sha256": "bb6f76852508226d7d4c439398500848a8a288b931a85ab6afcfb120d1b6e336",
+  "notes": "Telefonieren ist wieder raus",
+  "signature": "DQ9DFzukjKkDsuhANtq6jamcG68GGLLCZrxy4brHMLNb5v04gi8qH4P5C9ITyOVARKnuzxnhxyiOl9JpebUEAw=="
 }
