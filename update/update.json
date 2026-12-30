@@ -1,8 +1,8 @@
 {
-  "version": "1.5.0",
-  "file": "LMV-Styles-1.5.0.jar",
-  "size": 464367,
-  "sha256": "5f012b1e8467b6bf39cf0fc9224e53999b69b7d493d66a25e29030e4317f216f",
-  "notes": "Neu: Handy-Menü mit Selfie-Kamera",
-  "signature": "J422sL+gVK/RSbSbRHbsAFAYTSQgIYOURpx7FCVh1tH3Q9WQqzHM78D9ROj1Ik5jZv7kzBvDsRFjIXMmw4l2Dg=="
+  "version": "1.6.0",
+  "file": "LMV-Styles-1.6.0.jar",
+  "size": 562160,
+  "sha256": "7886751909474394e1715a8719c21a47ea8b50c5e34c8fcfc548001a22652c39",
+  "notes": "Neu: Telefonieren, Zoom und FPS-HUD",
+  "signature": "Jna+o3JGQCXuC27eStEbnOlZR7dsRpta4F0GDXaJDB9jyvwIqhT/LZ9KrCoMazhKegvwwSwTisD6fSOM1kwSDw=="
 }
