@@ -1,8 +1,8 @@
 {
-  "version": "1.8.0",
-  "file": "LMV-Styles-1.8.0.jar",
-  "size": 537606,
-  "sha256": "e5d94ebc47c2d595a648106006eaab7eef71216249403f262fd97f719c08e3ec",
-  "notes": "Neu: Auto AFK auf Hugo",
-  "signature": "O+qGvQgq6ILvmP1cgDPUlisaKGNAKSX8qKMquc6jJzXKQnu8Ntau0yCsKu4hyTIcwSUgBgt77xLOapA/EzdHAA=="
+  "version": "1.8.1",
+  "file": "LMV-Styles-1.8.1.jar",
+  "size": 537598,
+  "sha256": "435899abafaa71f8f41bbb5dd3d045cf99329d48cbd6070bd228de17e1cf1a38",
+  "notes": "qJuli ist wieder als Leader zu sehen",
+  "signature": "iomlCqdbQHGgTCVb9tqnGjxrriYmwr5mjJkbjBCTR8sD/gIDHNTC3T4XMmI2au6ODEbwt3bnnxA/y8keNcxgAg=="
 }
