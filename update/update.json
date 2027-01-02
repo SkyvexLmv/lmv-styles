@@ -1,8 +1,8 @@
 {
-  "version": "1.8.2",
-  "file": "LMV-Styles-1.8.2.jar",
-  "size": 539021,
-  "sha256": "e941342a6a17267ab205d1b2f05f57f853fb6fa71aa523fdb48e082c0e580963",
-  "notes": "Fehlende Style-Packs werden jetzt angezeigt",
-  "signature": "/yXJi6DU14ZacpqNHgVyc5xzimYcJ/pqtCm8xaQ6A+dmagOIn769WhfXiwL8BoDaZ4bf3eeoEui2mmnw2qXXDg=="
+  "version": "1.9.0",
+  "file": "LMV-Styles-1.9.0.jar",
+  "size": 591024,
+  "sha256": "643a91208a56392470ab1b20f9e50632ed79d5f6ff4e80ee42ab8386082a662f",
+  "notes": "39 Kill-Effekte mit Live-Vorschau",
+  "signature": "dcAROKVCSonKce3gbX1kSwz5U5pu4mCfHXq6qBkbZvQgSzq+FdM2NNcd0FYbd94AEyxibx7pZm/UvLAbxaAaCQ=="
 }
